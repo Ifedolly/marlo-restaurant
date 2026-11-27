@@ -10,10 +10,10 @@
 
 export const restaurantInfo = {
   // Brand & Heritage
-  name: "Tony's",
-  tagline: "...since 2001",
+  name: "Marlo's",
+  tagline: "The Art of Good Taste. ",
   establishedYear: "2001",
-  heroSubtitle: "Exquisite coastal dining with homegrown, farm-fresh ingredients in Malibu.",
+  heroSubtitle: "An experience worth returning to.",
   aboutText:
     "Tony's is an exquisite restaurant that offers only the best meals at affordable prices. With our homegrown and fresh hand-picked ingredients, our dishes never disappoint.",
 

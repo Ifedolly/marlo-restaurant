@@ -9,16 +9,21 @@ export default function Hero() {
       <div className="hero-container">
         <div className="hero-content">
           {/* Main Brand Title */}
-          <h1 className="hero-title">{restaurantInfo.name}</h1>
+          {/* <h1 className="hero-title">{restaurantInfo.name}</h1> */}
 
           {/* Subtitle / Tagline */}
           <div className="hero-tagline">{restaurantInfo.tagline}</div>
-
+          
           {/* Action CTA */}
           <div className="hero-actions">
             <a href="#menu" className="hero-btn-primary">
               {/* <Utensils size={17} /> */}
               <span>BOOK A TABLE</span>
+
+            </a>
+            <a href="#menu" className="hero-btn-primary">
+              {/* <Utensils size={17} /> */}
+              <span>EXPLORE OUR MENU</span>
             </a>
           </div>
         </div>

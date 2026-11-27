@@ -43,7 +43,7 @@
    --color-bg-light-card: var(--color-cream-light);
 
    /* Text on Dark Backgrounds */
-   --color-text-primary: #ffffff;
+   --color-text-primary: #d3c66f;
    --color-text-secondary: #dcd3cb;
    --color-text-muted: #9e9187;
    --color-text-gold: var(--color-gold-light);
