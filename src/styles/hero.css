@@ -50,7 +50,7 @@
 
 /* Primary Brand Title */
 .hero-title {
-  font-family: var(--font-holiday);
+  font-family: var(--font-primary);
   font-size: clamp(3rem, 12vw, 6.25rem);
   font-weight: var(--weight-medium);
   line-height: 1.02;

@@ -16,6 +16,38 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* ==========================================================================
+   Minimalist Custom Scrollbar
+   Adapted to Tony's deep espresso & warm gold palette
+   Compatible with Firefox, Chrome, Safari, and Edge
+   ========================================================================== */
+/* Firefox */
+html,
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(197, 155, 39, 0.45) var(--color-espresso-dark);
+}
+
+/* Chrome, Safari, and Edge */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--color-espresso-dark);
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(197, 155, 39, 0.38);
+  border-radius: var(--radius-full);
+  border: 2px solid var(--color-espresso-dark);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold);
+}
+
 body {
   font-family: var(--font-body);
   font-size: var(--text-base);

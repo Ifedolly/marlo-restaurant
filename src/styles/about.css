@@ -66,12 +66,13 @@
   letter-spacing: var(--tracking-wider);
 }
 
-.about-title {
+.about-title,
+.about-content h2,
+.about-content h3 {
   font-family: var(--font-display);
   font-size: clamp(1.85rem, 5vw, 2.75rem);
   font-weight: var(--weight-bold);
-  color: var(--color-text-dark);
-  color:#886e4f;
+  color: #886e4f;
   line-height: var(--leading-tight);
   margin-bottom: var(--space-xs);
 }
@@ -79,14 +80,16 @@
 .about-lead {
   font-size: var(--text-lg);
   line-height: var(--leading-relaxed);
-  color: var(--color-text-dark);
+  color: var(--color-text-primary);
   font-weight: var(--weight-medium);
 }
 
-.about-text {
+.about-text,
+.about-content p {
+  font-family: var(--font-body);
   font-size: var(--text-base);
   line-height: var(--leading-relaxed);
-  color: var(--color-text-dark-secondary);
+  color: var(--color-text-secondary);
 }
 
 /* Feature Pillars */
@@ -153,20 +156,25 @@
   box-shadow: var(--shadow-sm);
 }
 
-/*  2. Progressive Enhancement: Tablet (min-width: 640px)*/
-@media (min-width: 640px) {
-  .about-pillars {
-    grid-template-columns: repeat(3, 1fr);
-    gap: var(--space-lg);
+/*  2. Progressive Enhancement: Tablet (min-width: 768px) */
+@media (min-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+    align-items: center;
+  }
+
+  .about-grid:has(.about-content:empty) {
+    grid-template-columns: 1fr;
   }
 
   .about-img {
-    height: 360px;
+    height: 380px;
   }
 }
 
-/*  3. Progressive Enhancement: Desktop (min-width: 900px)*/
-@media (min-width: 900px) {
+/*  3. Progressive Enhancement: Desktop (min-width: 1024px) */
+@media (min-width: 1024px) {
   .about-section {
     padding-top: var(--space-4xl);
     padding-bottom: var(--space-4xl);

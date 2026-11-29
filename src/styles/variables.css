@@ -1,9 +1,21 @@
 /* Tony's Design Tokens (variables.css) */
 
-/* Custom Font: Holiday (brand wordmark) */
+/* ==========================================================================
+   Font Registrations
+   ========================================================================== */
+/* Custom Font: Holiday (used exclusively for restaurant logo/brand in navbar) */
 @font-face {
   font-family: 'Holiday';
-  src: url('/Holiday.otf') format('opentype');
+  src: url('/fonts/Holiday.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Custom Font: Ivyora (general website font used throughout) */
+@font-face {
+  font-family: 'Ivyora';
+  src: url('/fonts/ivyora-display-regular.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -53,12 +65,18 @@
    --color-text-dark-secondary: #5a4537;
    --color-text-dark-muted: #857163;
 
-   /* 5. Typography (Centralized Fallbacks / Web Fonts) */
-   --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
-   --font-body: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-   --font-serif: Georgia, 'Times New Roman', serif;
-   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-   --font-holiday: 'Holiday', 'Playfair Display', Georgia, serif;
+   /* 5. Typography (Centralized System) */
+   /* Change website fonts here in one place: */
+   --font-brand-logo: 'Holiday', Georgia, serif;
+   --font-primary: 'Ivyora', 'Playfair Display', Georgia, serif;
+
+   /* Semantic aliases mapped to central definitions */
+   --font-display: var(--font-primary);
+   --font-body: var(--font-primary);
+   --font-holiday: var(--font-brand-logo);
+   --font-ivyora: var(--font-primary);
+   --font-serif: var(--font-primary);
+   --font-sans: var(--font-primary);
 
    /* Font Sizes */
    --text-xs: 0.75rem;
