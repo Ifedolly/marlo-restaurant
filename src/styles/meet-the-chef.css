@@ -1,0 +1,148 @@
+/* ==========================================================================
+   Meet The Chef Section Styles (meet-the-chef.css)
+   Mobile-First Implementation
+   ========================================================================== */
+
+.chef-section {
+  background-color: #131105;
+  background-color: #250603;
+  background-color: #131105;
+  color: var(--color-text-secondary);
+  padding-top: var(--space-4xl);
+  padding-bottom: var(--space-4xl);
+  position: relative;
+  scroll-margin-top: 5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.chef-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+.chef-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2xl);
+  align-items: center;
+}
+
+/* Content */
+.chef-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.chef-eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-gold);
+  font-weight: var(--weight-medium);
+}
+
+.chef-title {
+  font-family: var(--font-primary);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-primary);
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+}
+
+.chef-bio {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-xs);
+}
+
+.chef-lead {
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+  color: var(--color-gold-light);
+  font-weight: var(--weight-medium);
+}
+
+.chef-description {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+}
+
+/* Quote */
+.chef-quote {
+  margin-top: var(--space-md);
+  padding: var(--space-lg);
+  border-left: 2px solid var(--color-gold);
+  background-color: rgba(36, 23, 15, 0.4);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  position: relative;
+}
+
+.chef-quote p {
+  font-family: var(--font-primary);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--color-text-primary);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-xs);
+}
+
+.chef-signature {
+  display: block;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-gold);
+  font-style: normal;
+}
+
+/* Media */
+.chef-media {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(197, 155, 39, 0.15);
+}
+
+.chef-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Tablet (min-width: 768px) */
+@media (min-width: 768px) {
+  .chef-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2xl);
+  }
+
+  .chef-img {
+    height: 420px;
+  }
+}
+
+/* Desktop (min-width: 1024px) */
+@media (min-width: 1024px) {
+  .chef-grid {
+    grid-template-columns: 1.15fr 1fr;
+    gap: var(--space-3xl);
+  }
+
+  .chef-img {
+    height: 480px;
+  }
+}

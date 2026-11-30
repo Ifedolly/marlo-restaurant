@@ -88,6 +88,7 @@
   padding: 0;
   /* border-radius: var(--radius-sm); */
   color: var(--color-text-primary);
+  color: #c59b27;
   background-color: transparent;
   /* border: 1px solid var(--border-gold); */
   cursor: pointer;
@@ -161,10 +162,11 @@
 
 .drawer-brand-title {
   font-family: var(--font-brand-logo);
-  font-size: var(--text-2xl);
+  font-size: 1.35rem;
   font-weight: var(--weight-bold);
   color: var(--color-text-primary);
-  text-transform: uppercase;
+  color: #c59b27;
+  text-transform: lowercase;
   letter-spacing: var(--tracking-wider);
 }
 
@@ -215,7 +217,7 @@
 .drawer-nav-link {
   display: inline-block;
   font-family: var(--font-display);
-  font-size: clamp(2rem, 8vw, 3rem);
+  font-size: clamp(1.25rem, 5vw, 1.75rem);
   font-weight: var(--weight-medium);
   color: var(--color-text-primary);
   text-decoration: none;

@@ -33,7 +33,7 @@ export const restaurantInfo = {
     phone: "+2348023445572",
     phoneDisplay: "+234 802 344 5572",
     fax: "+234.230.110.2233",
-    email: "malibu@tonys.com",
+    email: "malibu@marlos.com",
     whatsAppNumber: "2348023445572", // Numerical format for wa.me URL
   },
 
@@ -46,14 +46,14 @@ export const restaurantInfo = {
 
   // Social Media Links (Placeholder targets)
   socials: [
-    { name: "Instagram", url: "#", handle: "@tonysmalibu" },
-    { name: "Facebook", url: "#", handle: "Tony's Malibu" },
-    { name: "TripAdvisor", url: "#", handle: "Tony's" },
+    { name: "Instagram", url: "#", handle: "@marlosmalibu" },
+    { name: "Facebook", url: "#", handle: "Marlo's Malibu" },
+    { name: "TripAdvisor", url: "#", handle: "Marlo's" },
   ],
 
   // Reservation CTA & Instructions
   reservation: {
     note: "Reservations are welcomed via WhatsApp or email. Walk-ins are accommodated based on daily seating availability.",
-    defaultWhatsAppMessage: "Hello Tony's, I would like to inquire about reserving a table.",
+    defaultWhatsAppMessage: "Hello Marlo's, I would like to inquire about reserving a table.",
   },
 };

@@ -14,15 +14,12 @@ export default function Hero() {
           {/* Subtitle / Tagline */}
           <div className="hero-tagline">{restaurantInfo.tagline}</div>
           
-          {/* Action CTA */}
+          {/* Action CTAs: Reduced size and side-by-side on all screens */}
           <div className="hero-actions">
-            <a href="#menu" className="hero-btn-primary">
-              {/* <Utensils size={17} /> */}
+            <a href="#reservation" className="hero-btn-primary">
               <span>BOOK A TABLE</span>
-
             </a>
             <a href="#menu" className="hero-btn-primary">
-              {/* <Utensils size={17} /> */}
               <span>EXPLORE OUR MENU</span>
             </a>
           </div>

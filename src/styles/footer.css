@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Tony's Footer Styles (footer.css)
+   Tony's / Marlo's Footer Styles (footer.css)
    Mobile-First Implementation
    ========================================================================== */
 
@@ -8,11 +8,13 @@
    -------------------------------------------------------------------------- */
 .footer {
   background-color: var(--color-espresso-dark);
+  background-color: #170e08;
   color: var(--color-text-secondary);
   border-top: 1px solid var(--border-gold);
-  padding-top: var(--space-3xl);
+  padding-top: var(--space-4xl);
   padding-bottom: var(--space-2xl);
   position: relative;
+  scroll-margin-top: 5rem;
 }
 
 .footer-container {
@@ -24,11 +26,169 @@
   padding-right: var(--container-padding);
 }
 
+/* --------------------------------------------------------------------------
+   2. Reserve a Table Section inside Footer
+   -------------------------------------------------------------------------- */
+.footer-reservation-section {
+  background-color: rgba(36, 23, 15, 0.7);
+  border: 1px solid rgba(197, 155, 39, 0.2);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2xl) var(--space-lg);
+  margin-bottom: var(--space-4xl);
+  scroll-margin-top: 5.5rem;
+}
+
+.footer-reservation-header {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto var(--space-2xl) auto;
+}
+
+.footer-reservation-eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-gold);
+  font-weight: var(--weight-medium);
+  margin-bottom: var(--space-2xs);
+}
+
+.footer-reservation-title {
+  font-family: var(--font-primary);
+  font-size: clamp(1.85rem, 4vw, 2.5rem);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-primary);
+  letter-spacing: 0.03em;
+  margin-bottom: var(--space-xs);
+}
+
+.footer-reservation-subtitle {
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-muted);
+}
+
+.reservation-error {
+  background-color: rgba(220, 38, 38, 0.15);
+  border: 1px solid rgba(220, 38, 38, 0.4);
+  color: #fca5a5;
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-xs);
+  font-size: var(--text-xs);
+  margin-bottom: var(--space-md);
+  text-align: center;
+}
+
+/* Form Grid */
+.reservation-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.reservation-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.reservation-field label {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-gold-light);
+  font-weight: var(--weight-medium);
+}
+
+.reservation-field input,
+.reservation-field select {
+  width: 100%;
+  height: 2.85rem;
+  padding: 0 var(--space-md);
+  background-color: rgba(23, 14, 8, 0.85);
+  border: 1px solid rgba(197, 155, 39, 0.25);
+  border-radius: var(--radius-xs);
+  color: var(--color-text-primary);
+  font-family: var(--font-primary);
+  font-size: 0.9375rem;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.reservation-field input:focus,
+.reservation-field select:focus {
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 2px rgba(197, 155, 39, 0.2);
+  outline: none;
+}
+
+.reservation-field input::placeholder {
+  color: rgba(220, 211, 203, 0.35);
+  font-size: 0.875rem;
+}
+
+.reservation-field select option {
+  background-color: var(--color-espresso-dark);
+  color: var(--color-text-primary);
+}
+
+.reservation-field-full {
+  grid-column: 1 / -1;
+}
+
+/* Submit & Notice */
+.reservation-submit-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  text-align: center;
+}
+
+.reservation-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  min-height: 3rem;
+  padding: 0.75rem 2.25rem;
+  background-color: #380b02;
+  color: var(--color-gold);
+  border: 1px solid var(--border-gold);
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-weight: var(--weight-semibold);
+  border-radius: var(--radius-xs);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.reservation-submit-btn:hover {
+  background-color: var(--color-gold);
+  color: var(--color-espresso-dark);
+  box-shadow: var(--shadow-gold);
+}
+
+.reservation-notice {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   3. Directory Grid
+   -------------------------------------------------------------------------- */
 .footer-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-2xl);
   margin-bottom: var(--space-3xl);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: var(--space-3xl);
 }
 
 /* Brand Column */
@@ -39,7 +199,7 @@
 }
 
 .footer-brand-title {
-  font-family: var(--font-display);
+  font-family: var(--font-primary);
   font-size: var(--text-2xl);
   font-weight: var(--weight-bold);
   color: var(--color-text-primary);
@@ -65,7 +225,7 @@
 
 /* Section Headings */
 .footer-heading {
-  font-family: var(--font-display);
+  font-family: var(--font-primary);
   font-size: var(--text-lg);
   font-weight: var(--weight-semibold);
   color: var(--color-text-primary);
@@ -191,9 +351,17 @@
 }
 
 /* --------------------------------------------------------------------------
-   2. Progressive Enhancement: Tablet (min-width: 640px)
+   4. Progressive Enhancement: Tablet (min-width: 640px)
    -------------------------------------------------------------------------- */
 @media (min-width: 640px) {
+  .footer-reservation-section {
+    padding: var(--space-3xl) var(--space-2xl);
+  }
+
+  .reservation-form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-2xl);
@@ -201,9 +369,13 @@
 }
 
 /* --------------------------------------------------------------------------
-   3. Progressive Enhancement: Desktop (min-width: 960px)
+   5. Progressive Enhancement: Desktop (min-width: 960px)
    -------------------------------------------------------------------------- */
 @media (min-width: 960px) {
+  .reservation-form-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
   .footer-grid {
     grid-template-columns: 2fr 1fr 1.5fr 1.25fr;
     gap: var(--space-xl);

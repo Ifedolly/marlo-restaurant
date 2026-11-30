@@ -1,0 +1,140 @@
+/* ==========================================================================
+   Guest Stories Section Styles (guest-stories.css)
+   Mobile-First Implementation
+   ========================================================================== */
+
+.stories-section {
+  background-color: var(--color-bg-primary);
+  background-color: #170e08;
+  color: var(--color-text-secondary);
+  padding-top: var(--space-4xl);
+  padding-bottom: var(--space-4xl);
+  position: relative;
+  scroll-margin-top: 5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.stories-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+.stories-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto var(--space-3xl) auto;
+}
+
+.stories-eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-gold);
+  margin-bottom: var(--space-xs);
+  font-weight: var(--weight-medium);
+}
+
+.stories-title {
+  font-family: var(--font-primary);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-primary);
+  letter-spacing: 0.04em;
+  margin-bottom: var(--space-sm);
+}
+
+.stories-subtitle {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-muted);
+}
+
+/* Grid */
+.stories-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+/* Card */
+.story-card {
+  background-color: #24170f;
+  background-color: rgba(36, 23, 15, 0.6);
+  border: 1px solid rgba(197, 155, 39, 0.15);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2xl) var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.story-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(197, 155, 39, 0.35);
+}
+
+.story-quote-symbol {
+  font-family: var(--font-primary);
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--color-gold);
+  opacity: 0.5;
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+.story-quote-text {
+  font-size: 0.9375rem;
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+  font-style: italic;
+  margin-bottom: var(--space-xl);
+  flex: 1;
+}
+
+.story-meta {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.story-guest {
+  font-family: var(--font-primary);
+  font-size: 0.9375rem;
+  color: #dfb743;
+  font-weight: var(--weight-medium);
+  font-style: normal;
+  letter-spacing: 0.04em;
+}
+
+.story-occasion {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* Tablet (min-width: 680px) */
+@media (min-width: 680px) {
+  .stories-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-xl);
+  }
+}
+
+/* Desktop (min-width: 1024px) */
+@media (min-width: 1024px) {
+  .stories-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-xl);
+  }
+}

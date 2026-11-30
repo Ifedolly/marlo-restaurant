@@ -21,31 +21,35 @@ html {
    Adapted to Tony's deep espresso & warm gold palette
    Compatible with Firefox, Chrome, Safari, and Edge
    ========================================================================== */
-/* Firefox */
-html,
-* {
-  scrollbar-width: thin;
-  scrollbar-color: rgba(197, 155, 39, 0.45) var(--color-espresso-dark);
-}
-
-/* Chrome, Safari, and Edge */
+/* Chrome, Edge, Safari, Brave, Opera */
+::-webkit-scrollbar,
 *::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 3px; /* <-- ADJUST THICKNESS HERE: Try 3px or 4px for ultra-thin */
+  height: 3px;
 }
 
+::-webkit-scrollbar-track,
 *::-webkit-scrollbar-track {
-  background: var(--color-espresso-dark);
+  background: transparent; /* Invisible floating track */
 }
 
+::-webkit-scrollbar-thumb,
 *::-webkit-scrollbar-thumb {
-  background: rgba(197, 155, 39, 0.38);
-  border-radius: var(--radius-full);
-  border: 2px solid var(--color-espresso-dark);
+  background: #380b02;
+  border-radius: 9999px;
 }
 
+::-webkit-scrollbar-thumb:hover,
 *::-webkit-scrollbar-thumb:hover {
   background: var(--color-gold);
+}
+
+/* Firefox only (kept inside @supports so Chromium doesn't override ::-webkit-scrollbar) */
+@supports (-moz-appearance: none) {
+  html, * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(197, 155, 39, 0.45) transparent;
+  }
 }
 
 body {

@@ -52,9 +52,8 @@ export default function Navbar() {
 
           {/* Desktop Center Logo / Brand Mark: Clickable to Home / Top */}
           <div className="navbar-center-brand-wrapper">
-            <a href="#home" className="navbar-brand navbar-brand-desktop" aria-label="Tony's Home">
-              {/* <span className="navbar-brand-title">{restaurantInfo.name}</span> */}
-              {/* <span className="navbar-brand-tagline">{restaurantInfo.tagline}</span> */}
+            <a href="#home" className="navbar-brand navbar-brand-desktop" aria-label={`${restaurantInfo.name} Home`}>
+              <span className="navbar-brand-title">{restaurantInfo.name}</span>
             </a>
           </div>
 

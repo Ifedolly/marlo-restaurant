@@ -6,13 +6,17 @@ export default function About() {
     <section id="about" className="about-section" aria-label="About Tony's">
       <div className="about-container">
         <div className="about-grid">
-          {/* Narrative Column (ready for replacement copy) */}
-          <div className="about-content" />
+          {/* Narrative Column */}
+          <div className="about-content">
+            <p className="about-lead-text">
+              Some things never go out of style: a beautifully prepared meal, a welcoming table and the pleasure of good company. At Marlo's, we draw inspiration from these enduring traditions, bringing a thoughtful approach to food and hospitality into a setting that feels both familiar and refreshingly contemporary.
+            </p>
+          </div>
 
           {/* Ambiance Photography Column */}
           <div className="about-media">
             <img
-              src="/images/romantic-table-setting.jpg"
+              src="/images/ab1.jpg"
               alt="Tony's dining ambiance and interior seating"
               className="about-img"
               loading="lazy"

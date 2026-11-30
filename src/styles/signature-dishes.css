@@ -1,0 +1,182 @@
+/* ==========================================================================
+   Signature Dishes Section Styles (signature-dishes.css)
+   Mobile-First Implementation
+   ========================================================================== */
+
+.signature-section {
+  /* background-color: var(--color-bg-primary); */
+  /* background-color: #170e08; */
+  background-color: #380b02;
+  color: var(--color-text-secondary);
+  padding-top: var(--space-4xl);
+  padding-bottom: var(--space-4xl);
+  position: relative;
+  scroll-margin-top: 5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.signature-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+/* Header */
+.signature-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto var(--space-3xl) auto;
+}
+
+.signature-eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-gold);
+  margin-bottom: var(--space-xs);
+  font-weight: var(--weight-medium);
+}
+
+.signature-title {
+  font-family: var(--font-primary);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-sm);
+  letter-spacing: 0.04em;
+}
+
+.signature-subtitle {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-muted);
+}
+
+/* Grid */
+.signature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-3xl);
+}
+
+/* Dish Card */
+.signature-card {
+  /* background-color: #24170f; */
+  /* background-color: rgba(36, 23, 15, 0.6); */
+  background-color: #380b02;
+  border: 1px solid rgba(197, 155, 39, 0.15);
+  border-radius: var(--radius-sm);
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.signature-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(197, 155, 39, 0.4);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.signature-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xs);
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+  padding-bottom: var(--space-xs);
+}
+
+.signature-dish-name {
+  font-family: var(--font-primary);
+  font-size: 1.25rem;
+  font-weight: var(--weight-medium);
+  color: #dfb743;
+  letter-spacing: 0.02em;
+}
+
+.signature-dish-price {
+  font-family: var(--font-primary);
+  font-size: 1.15rem;
+  color: var(--color-text-primary);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+}
+
+.signature-dish-desc {
+  font-size: 0.9375rem;
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-xs);
+  margin-bottom: var(--space-md);
+  flex: 1;
+}
+
+.signature-dish-tags {
+  display: flex;
+  gap: var(--space-2xs);
+  flex-wrap: wrap;
+}
+
+.signature-tag {
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-xs);
+  background-color: rgba(197, 155, 39, 0.1);
+  color: var(--color-gold-light);
+  border: 1px solid rgba(197, 155, 39, 0.25);
+}
+
+/* Footer / CTA */
+.signature-footer {
+  text-align: center;
+}
+
+.signature-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.75rem 2rem;
+  background-color: #380b02;
+  color: var(--color-gold);
+  border: 1px solid var(--border-gold);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  font-weight: var(--weight-semibold);
+  transition: all var(--transition-fast);
+}
+
+.signature-cta-btn:hover {
+  background-color: var(--color-gold);
+  color: var(--color-espresso-dark);
+}
+
+/* Tablet (min-width: 680px) */
+@media (min-width: 680px) {
+  .signature-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-xl);
+  }
+}
+
+/* Desktop (min-width: 1024px) */
+@media (min-width: 1024px) {
+  .signature-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-xl);
+  }
+}

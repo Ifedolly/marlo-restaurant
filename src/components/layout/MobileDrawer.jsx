@@ -56,9 +56,9 @@ export default function MobileDrawer({ isOpen, onClose }) {
             href="#home"
             className="drawer-brand"
             onClick={onClose}
-            aria-label="Tony's Home"
+            aria-label="Marlo's Home"
           >
-            <span className="drawer-brand-title">{restaurantInfo.name}</span>
+            <span className="drawer-brand-title">marlo's</span>
             <span className="drawer-brand-tagline">{restaurantInfo.tagline}</span>
           </a>
           <button
