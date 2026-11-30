@@ -12,7 +12,7 @@ export default function Hero() {
           {/* <h1 className="hero-title">{restaurantInfo.name}</h1> */}
 
           {/* Subtitle / Tagline */}
-          <div className="hero-tagline">{restaurantInfo.tagline}</div>
+          {/* <div className="hero-tagline">{restaurantInfo.tagline}</div> */}
           
           {/* Action CTAs: Reduced size and side-by-side on all screens */}
           <div className="hero-actions">

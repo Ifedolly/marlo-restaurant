@@ -58,7 +58,7 @@ export default function MobileDrawer({ isOpen, onClose }) {
             onClick={onClose}
             aria-label="Marlo's Home"
           >
-            <span className="drawer-brand-title">marlo's</span>
+            <span className="drawer-brand-title">Marlo's</span>
             <span className="drawer-brand-tagline">{restaurantInfo.tagline}</span>
           </a>
           <button
@@ -67,7 +67,7 @@ export default function MobileDrawer({ isOpen, onClose }) {
             onClick={onClose}
             aria-label="Close menu"
           >
-            <X size={24} />
+            <X size={26} strokeWidth={1.25} />
           </button>
         </div>
 

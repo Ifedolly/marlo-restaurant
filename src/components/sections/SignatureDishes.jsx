@@ -2,14 +2,11 @@ import React from 'react';
 import { menuItems } from '../../data/menuData';
 import '../../styles/signature-dishes.css';
 
-// Selection of curated standout dishes
+// Selection of exactly three curated standout dishes
 const signatureIds = [
   'salmon',
   'prime-ribeye',
   'truffle-tagliolini',
-  'rack-of-lamb',
-  'chilean-sea-bass',
-  'chocolate-lava-cake',
 ];
 
 export default function SignatureDishes() {
@@ -29,7 +26,7 @@ export default function SignatureDishes() {
           </p>
         </div>
 
-        {/* Dishes Grid */}
+        {/* Dishes Grid — 3 Standout Dishes */}
         <div className="signature-grid">
           {featuredDishes.map((dish) => (
             <article key={dish.id} className="signature-card">
@@ -51,10 +48,15 @@ export default function SignatureDishes() {
           ))}
         </div>
 
-        {/* Bottom CTA */}
+        {/* Bottom CTA linking to Full Menu PDF */}
         <div className="signature-footer">
-          <a href="#reservation" className="signature-cta-btn">
-            Reserve a Table
+          <a
+            href="/menu/marlos-full-menu.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="signature-cta-btn"
+          >
+            Explore the Full Menu
           </a>
         </div>
       </div>

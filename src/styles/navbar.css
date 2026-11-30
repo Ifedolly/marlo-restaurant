@@ -86,19 +86,16 @@
   width: 2.75rem;
   height: 2.75rem;
   padding: 0;
-  /* border-radius: var(--radius-sm); */
-  color: var(--color-text-primary);
   color: #c59b27;
   background-color: transparent;
-  /* border: 1px solid var(--border-gold); */
+  border: none;
   cursor: pointer;
-  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+  transition: color var(--transition-fast), opacity var(--transition-fast);
 }
 
 .navbar-menu-btn:hover {
-  background-color: var(--color-gold-muted);
   color: var(--color-gold-light);
-  border-color: var(--color-gold);
+  opacity: 0.85;
 }
 
 /* --------------------------------------------------------------------------
@@ -121,28 +118,31 @@
   visibility: visible;
 }
 
-/* Occupies full viewport 100vw x 100vh / 100dvh */
+/* Occupies full viewport 100vw x 100vh / 100dvh — horizontal slide from right */
 .drawer-panel {
   position: fixed;
-  inset: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
   width: 100vw;
   height: 100vh;
   height: 100dvh;
   max-width: 100vw;
-  background-color: var(--color-espresso-dark);
-  background-color: #250603f5;
+  background-color: rgba(37, 6, 3, 0.98);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   z-index: calc(var(--z-drawer) + 1);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: var(--space-lg) var(--container-padding) var(--space-2xl) var(--container-padding);
-  transform: translateY(-100%);
-  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  overflow-y: auto;
+  padding: clamp(1rem, 2.5vh, 1.5rem) var(--container-padding) clamp(1rem, 3vh, 1.75rem) var(--container-padding);
+  transform: translateX(100%);
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  overflow: hidden;
 }
 
 .drawer-panel.is-open {
-  transform: translateY(0);
+  transform: translateX(0);
 }
 
 .drawer-header {
@@ -150,7 +150,7 @@
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  padding-bottom: var(--space-md);
+  padding-bottom: clamp(0.5rem, 1.5vh, 0.75rem);
   width: 100%;
 }
 
@@ -164,9 +164,7 @@
   font-family: var(--font-brand-logo);
   font-size: 1.35rem;
   font-weight: var(--weight-bold);
-  color: var(--color-text-primary);
   color: #c59b27;
-  text-transform: lowercase;
   letter-spacing: var(--tracking-wider);
 }
 
@@ -182,17 +180,17 @@
   justify-content: center;
   width: 2.75rem;
   height: 2.75rem;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-gold);
-  color: var(--color-text-secondary);
+  padding: 0;
+  border: none;
+  color: #c59b27;
   background-color: transparent;
   cursor: pointer;
-  transition: background-color var(--transition-fast), color var(--transition-fast);
+  transition: color var(--transition-fast), opacity var(--transition-fast);
 }
 
 .drawer-close-btn:hover {
-  background-color: var(--color-gold-muted);
   color: var(--color-gold-light);
+  opacity: 0.85;
 }
 
 .drawer-nav {
@@ -200,7 +198,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: var(--space-xl) 0;
+  margin: auto 0;
   width: 100%;
 }
 
@@ -208,7 +206,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-lg);
+  gap: clamp(0.85rem, 3vh, 1.75rem);
   list-style: none;
   width: 100%;
   text-align: center;
@@ -217,56 +215,61 @@
 .drawer-nav-link {
   display: inline-block;
   font-family: var(--font-display);
-  font-size: clamp(1.25rem, 5vw, 1.75rem);
+  font-size: clamp(1.2rem, 5vw, 1.55rem);
   font-weight: var(--weight-medium);
   color: var(--color-text-primary);
   text-decoration: none;
   text-transform: uppercase;
   letter-spacing: var(--tracking-wider);
-  padding: var(--space-xs) 0;
+  padding: 0.25rem 0;
   transition: color var(--transition-fast), transform var(--transition-fast);
 }
 
 .drawer-nav-link:hover {
   color: var(--color-gold-light);
-  transform: scale(1.05);
+  transform: scale(1.04);
 }
 
 .drawer-footer {
   display: flex;
   flex-direction: column;
-  gap: var(--space-md);
+  align-items: center;
+  gap: clamp(0.4rem, 1.2vh, 0.65rem);
   border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding-top: var(--space-lg);
+  padding-top: clamp(0.75rem, 2vh, 1.25rem);
   width: 100%;
   max-width: 440px;
   margin-left: auto;
   margin-right: auto;
+  text-align: center;
 }
 
 .drawer-cta {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-xs);
-  width: 100%;
-  min-height: 3.25rem;
-  padding: 0.875rem 1rem;
-  background-color: var(--color-gold);
-  color: var(--color-espresso-dark);
+  gap: 0.45rem;
+  width: auto;
+  max-width: 260px;
+  min-height: 2.5rem;
+  padding: 0.5rem 1.25rem;
+  background-color: #380b02;
+  color: var(--color-gold);
+  border: 1px solid var(--border-gold);
   font-family: var(--font-body);
   font-weight: var(--weight-semibold);
-  font-size: var(--text-sm);
+  font-size: 0.75rem;
   text-transform: uppercase;
-  letter-spacing: var(--tracking-wider);
-  border-radius: var(--radius-sm);
+  letter-spacing: 0.12em;
+  border-radius: var(--radius-xs);
   text-decoration: none;
-  transition: background-color var(--transition-fast), transform var(--transition-fast);
+  transition: all var(--transition-fast);
 }
 
 .drawer-cta:hover {
-  background-color: var(--color-gold-light);
+  background-color: var(--color-gold);
   color: var(--color-espresso-dark);
+  box-shadow: var(--shadow-gold);
 }
 
 .drawer-info-snippet {

@@ -77,7 +77,7 @@ export default function Navbar() {
             aria-label="Open menu"
             aria-expanded={isDrawerOpen}
           >
-            <MenuIcon size={24} />
+            <MenuIcon size={26} strokeWidth={1.25} />
           </button>
         </div>
       </header>

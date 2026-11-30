@@ -165,18 +165,16 @@
   color: var(--color-espresso-dark);
 }
 
-/* Tablet (min-width: 680px) */
-@media (min-width: 680px) {
+/* Tablet & Desktop: 3 dishes in a balanced 3-column row */
+@media (min-width: 768px) {
   .signature-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-xl);
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-lg);
   }
 }
 
-/* Desktop (min-width: 1024px) */
 @media (min-width: 1024px) {
   .signature-grid {
-    grid-template-columns: repeat(3, 1fr);
     gap: var(--space-xl);
   }
 }
