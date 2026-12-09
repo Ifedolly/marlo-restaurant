@@ -5,7 +5,8 @@
 
 .stories-section {
   background-color: var(--color-bg-primary);
-  background-color: #170e08;
+  background-color: #380b02;
+  /* background-color: #131105; */
   color: var(--color-text-secondary);
   padding-top: var(--space-4xl);
   padding-bottom: var(--space-4xl);
@@ -64,8 +65,8 @@
 
 /* Card */
 .story-card {
-  background-color: #24170f;
-  background-color: rgba(36, 23, 15, 0.6);
+  background-color: #131105;
+  background-color: #380b02;
   border: 1px solid rgba(197, 155, 39, 0.15);
   border-radius: var(--radius-sm);
   padding: var(--space-2xl) var(--space-xl);
