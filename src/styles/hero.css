@@ -39,7 +39,7 @@
 
 .hero-content {
   width: 100%;
-  max-width: 720px;
+  max-width: 980px;
   margin-left: auto;
   margin-right: auto;
   display: flex;
@@ -48,97 +48,77 @@
   justify-content: center;
 }
 
-/* Primary Brand Title */
-.hero-title {
+/* Primary Editorial Headline */
+.hero-headline {
   font-family: var(--font-primary);
-  font-size: clamp(3rem, 12vw, 6.25rem);
-  font-weight: var(--weight-medium);
-  line-height: 1.02;
-  color: var(--color-text-primary);
-  color: #886e4f;
-  letter-spacing: 0.12em;
-  text-transform: lowercase;
-  margin: 0;
-  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
-}
-
-/* Subtitle / Tagline */
-.hero-tagline {
-  font-family: var(--font-display);
-  font-size: clamp(1.125rem, 4vw, 1.75rem);
-  font-style: italic;
+  font-size: clamp(2rem, 7.2vw, 2.85rem);
   font-weight: var(--weight-regular);
-  color: var(--color-gold-light);
-  /* letter-spacing: 0.16em; */
-  margin-top: var(--space-xs);
-  margin-bottom: var(--space-3xl);
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
-  opacity: 0.95;
+  font-style: normal;
+  line-height: 1.15;
+  letter-spacing: -0.005em;
+  color: #E8DFC9;
+  max-width: 13.75em;
+  margin: 0;
+  text-wrap: balance;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
 }
 
-/* Action CTAs: Responsive side-by-side on all screens */
+.hero-headline-italic {
+  font-family: inherit;
+  font-style: italic;
+  font-weight: inherit;
+  color: #C8B58F;
+  white-space: nowrap;
+}
+
+/* Understated Supporting Line */
+.hero-supporting {
+  font-family: var(--font-body);
+  font-size: clamp(0.9375rem, 2.2vw, 1.125rem);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-normal);
+  letter-spacing: 0.02em;
+  color: rgba(232, 223, 201, 0.8);
+  max-width: 44ch;
+  margin-top: clamp(1rem, 2.5vw, 1.375rem);
+  margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
+  text-wrap: balance;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* Single Primary CTA */
 .hero-actions {
   display: flex;
-  flex-direction: row;
   justify-content: center;
   align-items: center;
   width: 100%;
-  max-width: 460px;
-  gap: clamp(0.5rem, 2vw, 1rem);
 }
 
 .hero-btn-primary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-2xs);
-  flex: 1;
   min-height: 2.75rem;
-  padding: 0.625rem clamp(0.5rem, 2vw, 1.25rem);
+  padding: 0.75rem 2rem;
   background-color: #380b02;
   color: var(--color-gold);
+  border: 1px solid var(--border-gold);
   font-family: var(--font-body);
   font-weight: var(--weight-semibold);
-  font-size: clamp(0.6875rem, 2.2vw, 0.75rem);
+  font-size: 0.75rem;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.16em;
   white-space: nowrap;
   text-decoration: none;
-  transition: background-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast), color var(--transition-fast);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .hero-btn-primary:hover {
-  background-color: var(--color-gold-light);
-  color: var(--color-espresso-dark);
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-gold);
-}
-
-.hero-btn-secondary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-xs);
-  width: 100%;
-  min-height: 3.25rem;
-  padding: 0.875rem 1.75rem;
-  background-color: transparent;
-  color: var(--color-text-primary);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  font-family: var(--font-body);
-  font-weight: var(--weight-semibold);
-  font-size: var(--text-xs);
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
-  border-radius: var(--radius-sm);
-  text-decoration: none;
-  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
-}
-
-.hero-btn-secondary:hover {
+  background-color: var(--color-gold);
   border-color: var(--color-gold);
-  color: var(--color-gold-light);
-  background-color: var(--color-gold-muted);
+  color: var(--color-espresso-dark);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-gold);
 }
 
 /* 2. Progressive Enhancement: Tablet & Desktop (min-width: 640px)*/
@@ -151,20 +131,15 @@
     padding-bottom: var(--space-3xl);
   }
 
-  .hero-tagline {
-    margin-top: var(--space-sm);
-    margin-bottom: var(--space-4xl);
-  }
-
-  .hero-actions {
-    max-width: 480px;
-    gap: var(--space-md);
+  .hero-headline {
+    font-size: clamp(2.85rem, 5.2vw, 3.75rem);
+    line-height: 1.12;
   }
 
   .hero-btn-primary {
-    min-height: 3rem;
-    padding: 0.75rem 1.5rem;
-    font-size: 0.8125rem;
+    min-height: 2.875rem;
+    padding: 0.8125rem 2.25rem;
+    font-size: 0.75rem;
   }
 }
 
@@ -176,12 +151,8 @@
     min-height: 100dvh;
   }
 
-  .hero-title {
-    font-size: 6.25rem;
-    letter-spacing: 0.14em;
-  }
-
-  .hero-tagline {
-    font-size: 1.75rem;
+  .hero-headline {
+    font-size: clamp(3.75rem, 4.4vw, 4.375rem);
+    line-height: 1.1;
   }
 }
