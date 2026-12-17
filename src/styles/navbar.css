@@ -22,8 +22,7 @@
 
 /* Solid state when scrolled past Hero */
 .navbar.navbar-scrolled {
-  background-color: #250603;
-  background-color: #250603f5;
+  /* background-color: #380b02; */
   background-color: #131105;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);

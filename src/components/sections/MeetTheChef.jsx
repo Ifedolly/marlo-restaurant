@@ -32,7 +32,7 @@ export default function MeetTheChef() {
           {/* Photography Column */}
           <div className="chef-media">
             <img
-              src="/images/hhh.jpg"
+              src="/images/ch3.jpg"
               alt="Culinary craftsmanship and dining atmosphere"
               className="chef-img"
               loading="lazy"

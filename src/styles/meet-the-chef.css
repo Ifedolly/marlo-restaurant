@@ -4,9 +4,7 @@
    ========================================================================== */
 
 .chef-section {
-  background-color: #131105;
-  background-color: #250603;
-  background-color: #131105;
+  background-color:#f0dca7;
   color: var(--color-text-secondary);
   padding-top: var(--space-4xl);
   padding-bottom: var(--space-4xl);
@@ -110,9 +108,9 @@
 .chef-media {
   position: relative;
   width: 100%;
-  border-radius: var(--radius-sm);
+  /* border-radius: var(--radius-sm); */
   overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); */
   border: 1px solid rgba(197, 155, 39, 0.15);
 }
 
