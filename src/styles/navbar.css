@@ -33,7 +33,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 4.5rem;
+  height: 3.875rem;
   padding-left: var(--container-padding);
   padding-right: var(--container-padding);
   max-width: var(--container-max);
@@ -109,12 +109,14 @@
   z-index: var(--z-drawer);
   opacity: 0;
   visibility: hidden;
-  transition: opacity var(--transition-base), visibility var(--transition-base);
+  /* transition: opacity 0.48s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.48s cubic-bezier(0.22, 1, 0.36, 1); */
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0.7s;
 }
 
 .drawer-backdrop.is-open {
   opacity: 1;
   visibility: visible;
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
 }
 
 /* Occupies full viewport 100vw x 100vh / 100dvh — horizontal slide from right */
@@ -136,7 +138,7 @@
   justify-content: space-between;
   padding: clamp(1rem, 2.5vh, 1.5rem) var(--container-padding) clamp(1rem, 3vh, 1.75rem) var(--container-padding);
   transform: translateX(100%);
-  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
   overflow: hidden;
 }
 
@@ -282,7 +284,7 @@
    3. Progressive Enhancement: Desktop Navigation Layout (min-width: 900px)
    Uses a 5-column CSS Grid with display:contents on wrapper elements
    so each navbar item occupies its own equal-width column, producing
-   truly balanced spacing:  Menu | About | Tony's | Gallery | Contact
+   truly balanced spacing:  Menu | About | Marlo's | Our Chef | Contact
    -------------------------------------------------------------------------- */
 @media (min-width: 900px) {
   /* Hide mobile-only elements */
@@ -297,7 +299,7 @@
     grid-template-columns: repeat(5, minmax(0, 1fr));
     align-items: center;
     max-width: 1400px;
-    height: 5.25rem;
+    height: 4.75rem;
     padding-left: clamp(3rem, 6vw, 6rem);
     padding-right: clamp(3rem, 6vw, 6rem);
   }

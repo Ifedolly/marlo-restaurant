@@ -22,11 +22,11 @@ export default function MobileDrawer({ isOpen, onClose }) {
     }
   }, [isOpen, onClose]);
 
-  // Mobile navigation order: Menu -> About -> Gallery -> Contact
+  // Mobile navigation order: Menu -> About -> Our Chef -> Contact
   const navLinks = [
     { label: 'Menu', href: '#menu' },
     { label: 'About', href: '#about' },
-    { label: 'Gallery', href: '#gallery' },
+    { label: 'Our Chef', href: '#chef' },
     { label: 'Contact', href: '#contact' },
   ];
 

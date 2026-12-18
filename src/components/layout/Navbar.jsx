@@ -14,7 +14,7 @@ export default function Navbar() {
       if (hero) {
         const rect = hero.getBoundingClientRect();
         // Transition to solid once scrolled past the hero section (hero bottom reaches navbar height)
-        setIsScrolled(rect.bottom <= 80);
+        setIsScrolled(rect.bottom <= 72);
       } else {
         setIsScrolled(window.scrollY > 80);
       }
@@ -57,11 +57,11 @@ export default function Navbar() {
             </a>
           </div>
 
-          {/* Desktop Right Navigation: Gallery | Contact */}
+          {/* Desktop Right Navigation: Our Chef | Contact */}
           <nav className="navbar-nav-right" aria-label="Primary Navigation Right">
             <ul className="navbar-links">
               <li>
-                <a href="#gallery" className="navbar-link">Gallery</a>
+                <a href="#chef" className="navbar-link">Our Chef</a>
               </li>
               <li>
                 <a href="#contact" className="navbar-link">Contact</a>

@@ -4,13 +4,15 @@
    ========================================================================== */
 
 .chef-section {
-  background-color:#f0dca7;
-  color: var(--color-text-secondary);
+  background-color: #f0dca7;
+  /* background-color: #fce9b5; */
+  /* background-color: #380b02; */
+  color: #380B02;
   padding-top: var(--space-4xl);
   padding-bottom: var(--space-4xl);
   position: relative;
   scroll-margin-top: 5rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid rgba(19, 17, 5, 0.08);
 }
 
 .chef-container {
@@ -42,15 +44,15 @@
   font-size: var(--text-xs);
   text-transform: uppercase;
   letter-spacing: 0.2em;
-  color: var(--color-gold);
-  font-weight: var(--weight-medium);
+  color: var(--color-text-dark-secondary);
+  font-weight: var(--weight-semibold);
 }
 
 .chef-title {
   font-family: var(--font-primary);
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: var(--weight-medium);
-  color: var(--color-text-primary);
+  color: #3a330d;
   letter-spacing: 0.04em;
   line-height: 1.15;
 }
@@ -65,14 +67,14 @@
 .chef-lead {
   font-size: var(--text-lg);
   line-height: var(--leading-relaxed);
-  color: var(--color-gold-light);
+  color: #380B02;
   font-weight: var(--weight-medium);
 }
 
 .chef-description {
   font-size: var(--text-base);
   line-height: var(--leading-relaxed);
-  color: var(--color-text-secondary);
+  color: #380B02;
 }
 
 /* Quote */
@@ -80,16 +82,25 @@
   margin-top: var(--space-md);
   padding: var(--space-lg);
   border-left: 2px solid var(--color-gold);
-  background-color: rgba(36, 23, 15, 0.4);
+  background-color: rgba(19, 17, 5, 0.05);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   position: relative;
+}
+
+.chef-quote-mark {
+  display: block;
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--color-gold);
+  margin-bottom: var(--space-2xs);
 }
 
 .chef-quote p {
   font-family: var(--font-primary);
   font-size: 1.05rem;
   font-style: italic;
-  color: var(--color-text-primary);
+  color: #380B02;
   line-height: var(--leading-relaxed);
   margin-bottom: var(--space-xs);
 }
@@ -100,8 +111,9 @@
   font-size: var(--text-xs);
   text-transform: uppercase;
   letter-spacing: 0.15em;
-  color: var(--color-gold);
+  color: var(--color-text-dark-secondary);
   font-style: normal;
+  font-weight: var(--weight-medium);
 }
 
 /* Media */
@@ -111,7 +123,7 @@
   /* border-radius: var(--radius-sm); */
   overflow: hidden;
   /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); */
-  border: 1px solid rgba(197, 155, 39, 0.15);
+  border: 1px solid rgba(197, 155, 39, 0.3);
 }
 
 .chef-img {
