@@ -306,7 +306,7 @@ export default function Footer() {
             &copy; {currentYear} {restaurantInfo.name}. All rights reserved.
           </p>
           <p className="footer-disclaimer">
-            Malibu, California &bull; Pacific Coast Highway
+            Emma Cole, Lagos &bull; Lekki
           </p>
         </div>
 

@@ -99,7 +99,7 @@ export default function MobileDrawer({ isOpen, onClose }) {
             <span>Reserve via WhatsApp</span>
           </a>
           <p className="drawer-info-snippet">
-            {restaurantInfo.address.street} &bull; Malibu, CA
+            {restaurantInfo.address.street} &bull; Lekki, Lagos
           </p>
         </div>
       </div>
