@@ -32,17 +32,41 @@ export default function GuestStories() {
       <div className="stories-container">
         {/* Header */}
         <div className="stories-header">
-          <span className="stories-eyebrow">Shared Moments</span>
-          <h2 className="stories-title">Guest Stories</h2>
-          <p className="stories-subtitle">
+          <span
+            className="stories-eyebrow"
+            data-aos="fade-up"
+            data-aos-duration="1050"
+          >
+            Shared Moments
+          </span>
+          <h2
+            className="stories-title"
+            data-aos="fade-up"
+            data-aos-duration="1150"
+            data-aos-delay="100"
+          >
+            Guest Stories
+          </h2>
+          <p
+            className="stories-subtitle"
+            data-aos="fade-up"
+            data-aos-duration="1150"
+            data-aos-delay="200"
+          >
             Reflections and memorable evenings experienced around our table.
           </p>
         </div>
 
         {/* Stories Grid */}
         <div className="stories-grid">
-          {initialStories.map((story) => (
-            <article key={story.id} className="story-card">
+          {initialStories.map((story, index) => (
+            <article
+              key={story.id}
+              className="story-card"
+              data-aos="fade-up"
+              data-aos-duration="1150"
+              data-aos-delay={index * 150}
+            >
               <span className="story-quote-symbol">&ldquo;</span>
               <p className="story-quote-text">{story.quote}</p>
               <footer className="story-meta">

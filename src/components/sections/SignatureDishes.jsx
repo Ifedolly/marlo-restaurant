@@ -19,17 +19,41 @@ export default function SignatureDishes() {
       <div className="signature-container">
         {/* Section Header */}
         <div className="signature-header">
-          <span className="signature-eyebrow">Curated Selections</span>
-          <h2 className="signature-title">Signature Dishes</h2>
-          <p className="signature-subtitle">
+          <span
+            className="signature-eyebrow"
+            data-aos="fade-up"
+            data-aos-duration="1050"
+          >
+            Curated Selections
+          </span>
+          <h2
+            className="signature-title"
+            data-aos="fade-up"
+            data-aos-duration="1150"
+            data-aos-delay="100"
+          >
+            Signature Dishes
+          </h2>
+          <p
+            className="signature-subtitle"
+            data-aos="fade-up"
+            data-aos-duration="1150"
+            data-aos-delay="200"
+          >
             A showcase of time-honored preparations, homegrown ingredients, and seasonal inspiration.
           </p>
         </div>
 
         {/* Dishes Grid — 3 Standout Dishes */}
         <div className="signature-grid">
-          {featuredDishes.map((dish) => (
-            <article key={dish.id} className="signature-card">
+          {featuredDishes.map((dish, index) => (
+            <article
+              key={dish.id}
+              className="signature-card"
+              data-aos="fade-up"
+              data-aos-duration="1150"
+              data-aos-delay={index * 150}
+            >
               <div className="signature-card-header">
                 <h3 className="signature-dish-name">{dish.name}</h3>
                 <span className="signature-dish-price">{dish.price}</span>
@@ -49,7 +73,12 @@ export default function SignatureDishes() {
         </div>
 
         {/* Bottom CTA linking to Full Menu PDF */}
-        <div className="signature-footer">
+        <div
+          className="signature-footer"
+          data-aos="fade-up"
+          data-aos-duration="1150"
+          data-aos-delay="200"
+        >
           <a
             href="/menu/marlos-full-menu.pdf"
             target="_blank"

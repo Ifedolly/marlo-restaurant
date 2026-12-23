@@ -14,6 +14,7 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 /* ==========================================================================
@@ -60,6 +61,7 @@ body {
   color: var(--color-text-secondary);
   background-color: var(--color-bg-primary);
   min-height: 100vh;
+  overflow-x: clip;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -171,6 +173,46 @@ button {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Ensure elements remain visible if AOS fails to initialize or motion is reduced */
+html:not(.aos-enabled) [data-aos] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Subtle AOS travel distance & image reveal polish for understated fine-dining feel */
+html.aos-enabled [data-aos='fade-up'] {
+  transform: translate3d(0, 26px, 0);
+}
+
+html.aos-enabled [data-aos='fade-down'] {
+  transform: translate3d(0, -26px, 0);
+}
+
+html.aos-enabled [data-aos='fade-in'] .about-img,
+html.aos-enabled [data-aos='fade-in'] .chef-img,
+html.aos-enabled .hero-bg[data-aos='fade-in'] {
+  transform: scale(1.035);
+  transition:
+    opacity 1.25s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.aos-enabled [data-aos='fade-in'].aos-animate .about-img,
+html.aos-enabled [data-aos='fade-in'].aos-animate .chef-img {
+  transform: scale(1);
+  transition-delay: 150ms;
+}
+
+html.aos-enabled .hero-bg[data-aos='fade-in'].aos-animate {
+  transform: scale(1);
 }
 
 /* Layout Utilities: Reusable Containers */

@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import AOS from 'aos';
 import Navbar from './components/layout/Navbar';
 import Hero from './components/sections/Hero';
 import About from './components/sections/About';
@@ -9,6 +10,28 @@ import Footer from './components/layout/Footer';
 import WhatsAppFloatingBtn from './components/layout/WhatsAppFloatingBtn';
 
 export default function App() {
+  useEffect(() => {
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReducedMotion) return;
+
+    try {
+      document.documentElement.classList.add('aos-enabled');
+      AOS.init({
+        duration: 1150,
+        easing: 'ease-out-cubic',
+        once: true,
+        offset: 30,
+        anchorPlacement: 'top-bottom',
+      });
+
+      const handleLoad = () => AOS.refresh();
+      window.addEventListener('load', handleLoad);
+      return () => window.removeEventListener('load', handleLoad);
+    } catch {
+      document.documentElement.classList.remove('aos-enabled');
+    }
+  }, []);
+
   return (
     <div className="app-layout">
       {/* Navigation Header */}

@@ -19,11 +19,11 @@ export const restaurantInfo = {
 
   // Physical Location (Preserved from legacy project - treat as placeholder)
   address: {
-    street: "21422 Pacific Coast Highway",
-    city: "Malibu",
-    state: "CA",
+    street: "21422 Emma Cole ",
+    city: "Lekki",
+    state: "Lagos",
     zip: "22605",
-    full: "21422 Pacific Coast Highway, Malibu, CA 22605",
+    full: "21422 Emma Cole, Lekki, Lagos",
     googleMapsUrl: "https://maps.google.com/?q=21422+Pacific+Coast+Highway,+Malibu,+CA+22605",
     googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d105820.7397753696!2d-118.82562479567954!3d34.02592164478148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80e81e3a9c72e47d%3A0x6b4f74d47c617b0!2sPacific%20Coast%20Hwy%2C%20Malibu%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
   },
@@ -33,7 +33,7 @@ export const restaurantInfo = {
     phone: "+2348023445572",
     phoneDisplay: "+234 802 344 5572",
     fax: "+234.230.110.2233",
-    email: "malibu@marlos.com",
+    email: "contact@marlos.com",
     whatsAppNumber: "2348023445572", // Numerical format for wa.me URL
   },
 

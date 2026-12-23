@@ -136,10 +136,12 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: clamp(1rem, 2.5vh, 1.5rem) var(--container-padding) clamp(1rem, 3vh, 1.75rem) var(--container-padding);
+  padding: clamp(0.65rem, 2dvh, 1.35rem) var(--container-padding) clamp(0.75rem, 2.5dvh, 1.5rem);
   transform: translateX(100%);
   transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
-  overflow: hidden;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
 }
 
 .drawer-panel.is-open {
@@ -150,8 +152,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-shrink: 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  padding-bottom: clamp(0.5rem, 1.5vh, 0.75rem);
+  padding-bottom: clamp(0.4rem, 1.4dvh, 0.75rem);
   width: 100%;
 }
 
@@ -195,11 +198,11 @@
 }
 
 .drawer-nav {
-  flex: 1;
+  flex: 1 0 auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: auto 0;
+  padding: clamp(0.5rem, 2dvh, 1.25rem) 0;
   width: 100%;
 }
 
@@ -207,7 +210,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(0.85rem, 3vh, 1.75rem);
+  gap: clamp(0.35rem, 2.2dvh, 1.35rem);
+  margin-block: auto;
   list-style: none;
   width: 100%;
   text-align: center;
@@ -216,13 +220,13 @@
 .drawer-nav-link {
   display: inline-block;
   font-family: var(--font-display);
-  font-size: clamp(1.2rem, 5vw, 1.55rem);
+  font-size: clamp(1rem, min(4vw, 3.6dvh), 1.35rem);
   font-weight: var(--weight-medium);
   color: var(--color-text-primary);
   text-decoration: none;
   text-transform: uppercase;
   letter-spacing: var(--tracking-wider);
-  padding: 0.25rem 0;
+  padding: clamp(0.15rem, 0.6dvh, 0.3rem) 0.5rem;
   transition: color var(--transition-fast), transform var(--transition-fast);
 }
 
@@ -235,9 +239,10 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(0.4rem, 1.2vh, 0.65rem);
+  flex-shrink: 0;
+  gap: clamp(0.35rem, 1dvh, 0.6rem);
   border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding-top: clamp(0.75rem, 2vh, 1.25rem);
+  padding-top: clamp(0.5rem, 1.8dvh, 1.15rem);
   width: 100%;
   max-width: 440px;
   margin-left: auto;
@@ -278,6 +283,22 @@
   color: var(--color-text-muted);
   text-align: center;
   line-height: var(--leading-normal);
+}
+
+/* Short-height / Mobile landscape safeguard */
+@media (max-height: 460px) {
+  .drawer-brand-tagline {
+    font-size: 0.6875rem;
+  }
+
+  .drawer-nav-list {
+    gap: 0.25rem;
+  }
+
+  .drawer-cta {
+    min-height: 2.25rem;
+    padding: 0.4rem 1.1rem;
+  }
 }
 
 /* --------------------------------------------------------------------------
@@ -354,6 +375,7 @@
     color: #c59b27;
     text-transform: uppercase;
     letter-spacing: 0.15em;
+    white-space: nowrap;
     padding: var(--space-xs) 0;
     position: relative;
     text-decoration: none;

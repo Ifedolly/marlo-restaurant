@@ -73,7 +73,12 @@ export default function Footer() {
           {/* ==============================================================
               Column 1: Integrated Reservation Form (Replaces Brand Column)
               ============================================================== */}
-          <div id="reservation" className="footer-reservation-col">
+          <div
+            id="reservation"
+            className="footer-reservation-col"
+            data-aos="fade-up"
+            data-aos-duration="1150"
+          >
             <h4 className="footer-heading">Reserve a Table</h4>
             <p className="footer-res-note">
               Inquire directly with our host via WhatsApp.
@@ -203,7 +208,12 @@ export default function Footer() {
           {/* ==============================================================
               Column 2: Navigation Links
               ============================================================== */}
-          <div className="footer-nav-col">
+          <div
+            className="footer-nav-col"
+            data-aos="fade-up"
+            data-aos-duration="1150"
+            data-aos-delay="100"
+          >
             <h4 className="footer-heading">Navigation</h4>
             <ul className="footer-nav-list">
               {navLinks.map((link) => (
@@ -219,7 +229,12 @@ export default function Footer() {
           {/* ==============================================================
               Column 3: Location & Contact
               ============================================================== */}
-          <div className="footer-contact-col">
+          <div
+            className="footer-contact-col"
+            data-aos="fade-up"
+            data-aos-duration="1150"
+            data-aos-delay="200"
+          >
             <h4 className="footer-heading">Location & Contact</h4>
             <ul className="footer-contact-list">
               <li className="footer-contact-item">
@@ -262,7 +277,12 @@ export default function Footer() {
           {/* ==============================================================
               Column 4: Operating Hours
               ============================================================== */}
-          <div className="footer-hours-col">
+          <div
+            className="footer-hours-col"
+            data-aos="fade-up"
+            data-aos-duration="1150"
+            data-aos-delay="300"
+          >
             <h4 className="footer-heading">Hours</h4>
             <ul className="footer-hours-list">
               {restaurantInfo.hours.map((schedule, idx) => (
@@ -276,7 +296,12 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar: Copyright & Disclaimer */}
-        <div className="footer-bottom">
+        <div
+          className="footer-bottom"
+          data-aos="fade-up"
+          data-aos-duration="1100"
+          data-aos-offset="0"
+        >
           <p>
             &copy; {currentYear} {restaurantInfo.name}. All rights reserved.
           </p>
@@ -284,6 +309,16 @@ export default function Footer() {
             Malibu, California &bull; Pacific Coast Highway
           </p>
         </div>
+
+        <p
+          className="footer-portfolio-disclaimer"
+          data-aos="fade-in"
+          data-aos-duration="1100"
+          data-aos-delay="150"
+          data-aos-offset="0"
+        >
+          All images and content in this project are used for educational and portfolio demonstration purposes. All respective rights belong to their original owners.
+        </p>
       </div>
     </footer>
   );
